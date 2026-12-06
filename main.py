@@ -4,7 +4,7 @@ from pathlib import Path as FilePath
 ENTRY_LINE = (
     "Seven pizza slices vanished in minutes; then four adults held a summit over me,"
     " whispered 'don't be greedy,' and gave the job to the lid."
-)  # one line, 138 characters
+)  # one line, 137 characters
 
 
 def write_entry() -> None:
